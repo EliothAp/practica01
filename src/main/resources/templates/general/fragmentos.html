@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity6">
+
+    <!--FRAGMENTO HEAD-->
+    <head th:fragment="head">
+        <title>Practica</title>
+        <meta charset="UTF-8"/>
+        <link th:href="@{/webjars/bootstrap/css/bootstrap.min.css}" rel="stylesheet"/>
+        <link th:href="@{/webjars/font-awesome/css/all.css}" rel="stylesheet"/>
+        <script th:src="@{/js/rutinas.js}"></script>
+        <script th:src="@{/webjars/jquery/jquery.min.js}"></script>
+        <script th:src="@{/webjars/popper.js/umd/popper.min.js}"></script>
+        <script th:src="@{/webjars/bootstrap/js/bootstrap.min.js}"></script>
+    </head>
+
+    <body>
+
+        <header th:fragment="header">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+                <div class="container-fluid">
+
+                    <!--Nombre del sistema-->
+                    <a class="navbar-brand fw-bold" th:href="@{/}">
+                        Practica01 - Árboles
+                    </a>
+
+                    <!--Menú de navegación-->
+                    <div class="navbar-nav">
+                        <a class="nav-link" th:href="@{/}">
+                            <i class="fas fa-home"></i> Inicio
+                        </a>
+                        <a class="nav-link" th:href="@{/arbol/listado}">
+                            <i class="fas fa-list"></i> Listado Árboles
+                        </a>
+                        <a class="nav-link" th:href="@{/arbol/nuevo}">
+                            <i class="fas fa-plus-circle"></i> Nuevo Árbol
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!--FOOTER-->
+        <footer th:fragment="footer">
+            <div class="container mt-4">
+                <hr>
+                    <div class="text-center">
+                        <p class="mb-1 fw-semibold">
+                            Práctica Spring Boot MVC - CRUD de Árboles
+                        </p>
+                        <p class="mb-1">
+                            Base de Datos: "practica" | Tabla: "arbol"
+                        </p>
+                        <small class="text-muted">
+                            Desarrollado en Apache NetBeans | Thymeleaf + Bootstrap + MySQL
+                        </small>
+                    </div>
+            </div>
+        </footer>
+
+    </body>
+</html>
